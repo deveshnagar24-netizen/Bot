@@ -13,7 +13,7 @@ function startBot() {
     host: 'bedrock.indernos.in',
     port: 18490,
     username: 'AFKBot',     // Apne bot ka naam
-    version: '1.21.50',     // Apne server ka exact Minecraft Bedrock version dalein
+    version: '1.26.70',     // Apne server ka exact Minecraft Bedrock version dalein
     offline: true,          // Cracked server ke liye
     skipPing: true,         // Ping/Discovery error skip karne ke liye
     transport: 'raknet',    // Direct RakNet connection ke liye

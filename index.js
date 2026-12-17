@@ -10,8 +10,8 @@ server.listen(process.env.PORT || 10000);
 
 function startBot() {
   const client = bedrock.createClient({
-    host: 'chotasitarasmp.mcsh.gg',
-    port: 19132,
+    host: 'optridentsmp.falixsrv.me',
+    port: 26996,
     username: 'AFKBot',     // Apne bot ka naam
     version: '1.26.70',     // Apne server ka exact Minecraft Bedrock version dalein
     offline: true,          // Cracked server ke liye

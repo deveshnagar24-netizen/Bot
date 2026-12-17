@@ -7,8 +7,8 @@ app.listen(process.env.PORT || 3000);
 
 function startBot() {
   const client = bedrock.createClient({
-    host: 'APNA_IP_YAHAN_DALEIN',
-    port: 19132, // Apna Port dalein
+    host: 'bedrock.indernos.in',
+    port: 18490, //
     username: 'AFK_Bot',
     offline: true
   });
